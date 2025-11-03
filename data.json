@@ -1,0 +1,94 @@
+{
+  "experts": [
+    {
+      "id": 1,
+      "name": "Rahul Kapoor",
+      "category": "Career Coach",
+      "bio": "Career strategist helping students and professionals transition into creative roles.",
+      "rating": 4.7,
+      "location": "Delhi, India",
+      "tags": ["career", "growth", "tech", "transition", "professional"]
+    },
+    {
+      "id": 2,
+      "name": "Priya Sharma",
+      "category": "Fitness Trainer",
+      "bio": "Certified fitness trainer specializing in yoga, strength training, and nutrition.",
+      "rating": 4.9,
+      "location": "Mumbai, India",
+      "tags": ["fitness", "yoga", "health", "nutrition", "wellness"]
+    },
+    {
+      "id": 3,
+      "name": "Dr. Ankit Verma",
+      "category": "Astrologer",
+      "bio": "Vedic astrology expert with 15 years of experience in horoscope reading and predictions.",
+      "rating": 4.5,
+      "location": "Jaipur, India",
+      "tags": ["astrology", "vedic", "horoscope", "predictions", "spiritual"]
+    },
+    {
+      "id": 4,
+      "name": "Meera Iyer",
+      "category": "Life Coach",
+      "bio": "Empowering individuals to achieve personal and professional goals through mindfulness.",
+      "rating": 4.8,
+      "location": "Bangalore, India",
+      "tags": ["life", "coach", "mindfulness", "personal", "development", "growth"]
+    },
+    {
+      "id": 5,
+      "name": "Arjun Singh",
+      "category": "Tech Mentor",
+      "bio": "Senior software engineer mentoring developers in full-stack development and cloud technologies.",
+      "rating": 4.6,
+      "location": "Hyderabad, India",
+      "tags": ["tech", "software", "development", "cloud", "programming", "career"]
+    },
+    {
+      "id": 6,
+      "name": "Sneha Patel",
+      "category": "Nutrition Expert",
+      "bio": "Clinical nutritionist helping people achieve their health goals through balanced diets.",
+      "rating": 4.7,
+      "location": "Ahmedabad, India",
+      "tags": ["nutrition", "diet", "health", "wellness", "fitness"]
+    },
+    {
+      "id": 7,
+      "name": "Vikram Malhotra",
+      "category": "Business Consultant",
+      "bio": "Startup advisor and business strategist with expertise in scaling businesses.",
+      "rating": 4.9,
+      "location": "Gurgaon, India",
+      "tags": ["business", "startup", "entrepreneur", "growth", "strategy", "career"]
+    },
+    {
+      "id": 8,
+      "name": "Kavita Reddy",
+      "category": "Mental Health Counselor",
+      "bio": "Licensed therapist specializing in anxiety, stress management, and relationship counseling.",
+      "rating": 4.8,
+      "location": "Chennai, India",
+      "tags": ["mental", "health", "therapy", "counseling", "wellness", "personal"]
+    },
+    {
+      "id": 9,
+      "name": "Amit Joshi",
+      "category": "Digital Marketing Expert",
+      "bio": "Growth hacker and digital marketing strategist for startups and SMEs.",
+      "rating": 4.6,
+      "location": "Pune, India",
+      "tags": ["marketing", "digital", "business", "growth", "strategy", "career"]
+    },
+    {
+      "id": 10,
+      "name": "Divya Krishnan",
+      "category": "Meditation Guide",
+      "bio": "Mindfulness and meditation expert helping people find inner peace and balance.",
+      "rating": 4.9,
+      "location": "Kochi, India",
+      "tags": ["meditation", "mindfulness", "spiritual", "wellness", "personal", "health"]
+    }
+  ]
+}
